@@ -24,3 +24,9 @@ If you ever want to go back to the default Fedora KWin package:
 sudo dnf copr disable dawid205/kwin-old-wobblywindows
 sudo dnf distro-sync kwin*
 ```
+
+## Build Status & Transparency
+All packages are built publicly on Fedora COPR from official Fedora sources with only `revert-wobbly.patch` applied:
+* **Fedora COPR:** [dawid205/kwin-old-wobblywindows](https://fedorainfracloud.org)
+
+

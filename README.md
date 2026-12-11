@@ -27,6 +27,6 @@ sudo dnf distro-sync kwin*
 
 ## Build Status & Transparency
 All packages are built publicly on Fedora COPR from official Fedora sources with only `revert-wobbly.patch` applied:
-* **Fedora COPR:** [dawid205/kwin-old-wobblywindows](https://fedorainfracloud.org)
+* **Fedora COPR:** [dawid205/kwin-old-wobblywindows](https://copr.fedorainfracloud.org/coprs/dawid205/kwin-old-wobblywindows/builds/)
 
 [![Copr build status](https://copr.fedorainfracloud.org/coprs/dawid205/kwin-old-wobblywindows/package/kwin/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/dawid205/kwin-old-wobblywindows/package/kwin/)

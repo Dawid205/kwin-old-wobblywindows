@@ -1,4 +1,4 @@
-# KWin Old Wobbly Windows (Fedora COPR)
+# KWin Old Wobbly Windows physics (Fedora COPR)
 
 A custom build of KDE Plasma's `kwin` for Fedora that reverts the Wobbly Windows physics changes introduced in Plasma 6.8.4, restoring the classic animation behavior.
 

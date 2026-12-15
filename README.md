@@ -2,7 +2,7 @@
 
 A custom build of KDE Plasma's `kwin` for Fedora that reverts the Wobbly Windows physics changes introduced in Plasma 6.8.4, restoring the classic animation behavior.
 
-*note: When kde releases a newer version of kwin before this COPR repository is rebuilt, a regular system update for example (`dnf upgrade`) may temporarily revert KWin to the official version until the COPR build catches up.*
+*note: When KDE releases a newer version of kwin before this COPR repository is rebuilt, a regular system update for example (`dnf upgrade`) may temporarily revert KWin to the official version until the COPR build catches up.*
 
 ## Installation (Fedora)
 
